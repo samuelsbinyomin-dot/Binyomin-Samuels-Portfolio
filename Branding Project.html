@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://use.typekit.net/avm3ner.css">
+    <link rel="stylesheet" href="https://use.typekit.net/avm3ner.css">
+    <link rel="stylesheet" href="https://use.typekit.net/avm3ner.css">
+    <title>Binyomin Samuels Portfolio</title>
+</head>
+
+<body>
+
+    <header>
+                <a href="index.html" class="logo"></a>
+        <nav class="desktop-nav">
+            <a href="index.html">Home</a>
+            <div class="dropdown">
+                <button class="dropbtn">Projects</button>
+                <div class="dropdown-content">
+                    <a href="Featured Projects.html">Featured Projects</a>
+                    <a href="Book Covers.html">Book Covers</a>
+                    <a href="Artistic Work.html">Artistic Work</a>
+                    <a href="Branding Project.html">Branding Projects</a>
+                </div>
+            </div>
+            <a href="Resume.html">Resume</a>
+        </nav>
+
+
+
+        <nav class="mobile-nav">
+            <a href="#"><img id="hamburger" src="images/Hamberger-menue.png" alt=""></a>
+            <div class="floating-nav" id="floating-nav">
+                <a href="index.html" class="floating-nav-item">Home</a>
+                <a href="Featured Projects.html" class="floating-nav-item">Featured Projects</a>
+                <a href="Book Covers.html" class="floating-nav-item">Book Covers</a>
+                <a href="Artistic Work.html" class="floating-nav-item">Artistic Work</a>
+                <a href="Branding Project.html" class="floating-nav-item">Branding Projects</a>
+                <a href="Resume.html" class="floating-nav-item">Resume</a>
+                <a href="#">
+                    <img src="images/close.png" alt="" id="floating-close" class="floating-close">
+                </a>
+            </div>
+
+        </nav>
+    </header>
+
+
+
+    <main class="main_featured">
+
+        <h1>Branding Projects</h1>
+
+        <div class="margin_branding">
+
+            <div class="two_columns part_one_row margin_branding">
+                <div>
+                    <img class="branding_image_size" src="images/Logo.png"
+                        alt="Image of logo for trnasformation fitness Studios">
+                </div>
+                <div class="text_column">
+                    <h3>T-Fit Studios Logo</h3>
+                    <p> A rebranding project, focused on Transformation Fitness Studios. The logo features a diagonally
+                        positioned dumbbell with different-sized weights, symbolizing transformation and inclusivity.
+                        The cyan and warm color palette reflects the studio's playful, welcoming atmosphere and unique
+                        approach to fitness.</p>
+                </div>
+            </div>
+
+
+
+            <div class="two_columns part_one_row margin_branding">
+                <div>
+                    <img class="branding_image_size" src="images/Com-341_Binyomin-Samuels_Poster-1-copy-copy-2.png"
+                        alt="Image of Poster 1 for trnasformation fitness Studios">
+                </div>
+                <div class="text_column">
+                    <h3>T-Fit Studios Poster</h3>
+                    <p>This poster is the second piece of the rebranding project for Transformation Fitness Studios. The
+                        poster uses a warm color palette with cyan accents to communicate the gym's welcoming, playful,
+                        and community-focused atmosphere. Sausage and FatFrank typography balance a fun, approachable
+                        feel with a mature brand identity. Credit for the photo used in the poster goes to Land O'Lakes, Inc. using the Unsplash License. </p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+
+
+    <footer>
+        <div class="footer_content">
+            <div>
+                <p>
+                    Copyright © 2026 <br> Binyomin Samuels
+                </p>
+            </div>
+            <div class="footer_contact">
+                <p>
+                    929-423-9366
+                    <br>
+                    Samuelsbinyomin@gmail.com
+                </p>
+                <a href="http://www.linkedin.com/in/binyomin-samuels-299797399" class="LinkedIn_Icon"></a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById("hamburger").addEventListener("click", function () {
+            document.getElementById("floating-nav").classList.add("makeItFloat");
+        })
+
+        document.querySelector("#floating-close").addEventListener("click", function () {
+            document.getElementById("floating-nav").classList.remove("makeItFloat");
+        })
+
+    </script>
+
+
+</body>
+
+</html>
